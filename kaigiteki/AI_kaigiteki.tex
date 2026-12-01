@@ -1,0 +1,29 @@
+\input{head.tex}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyvrb}
+\setlength{\topmargin}{-2cm}
+\setlength{\textheight}{26cm}
+\setlength{\oddsidemargin}{-0.5cm}
+\setlength{\evensidemargin}{-0.5cm}
+\setlength{\textwidth}{16cm}
+\begin{document}
+\def\thistime{nn} % to make this "no.\thistime"
+\renewcommand{\thepage}{}
+\title{AIさん に聞いてみました。「懐疑的なAIさん」をうまく呼び出すには}
+\maketitle
+% commandchars で エスケープとして使う文字を「開始、終了、通常のコマンド用」の順で指定します。
+% ここでは、通常のLaTeXと同じように \ { } を有効にします。
+\includegraphics[width=1.0\textwidth]{"kaigiteki.png"}
+
+漫画:chatgpt さん。 結果(google aimode さん作)は次のページから
+\newpage
+
+{\Large 数学の勉強の際に{\color{red}「懐疑的なAI」}を呼び出すには}
+
+(タイトルが漫画とは少し違うがそこはご愛嬌ということでおねがいします)
+\vskip 128pt
+\VerbatimInput[commandchars=\\\{\}]{AI_kaigiteki.txt}
+\end{document}
+
+

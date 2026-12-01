@@ -1,0 +1,242 @@
+\documentclass[12pt,dvipdfmx]{ujarticle}
+\usepackage{eucal,amsmath,amssymb,amsthm,fancybox}
+\usepackage{ulem}
+%       Theorem environments
+
+%% \theoremstyle{plain} %% This is the default
+\newtheorem{theorem}{定理}[section]
+%\renewcommand{\thetheorem}{}
+\newtheorem{nitheorem}{あまり重要でない定理}[section]
+\renewcommand{\thenitheorem}{}
+\newtheorem{refprop}{Proposition}
+\renewcommand{\therefprop}{}
+\newtheorem{cor}{系}[section]
+\newtheorem{lemma}{補題}[section]
+\newtheorem{fact}{事実}[section]
+\newtheorem{proposition}[theorem]{命題}
+\newtheorem{corollary}[theorem]{系}
+\newtheorem{ax}{Axiom}
+\newtheorem{myq}{問題}[subsection]
+
+\theoremstyle{definition}
+	\newtheorem{dfn}{定義}[section]
+	\newtheorem{exmp}{例}[section]
+	\newtheorem{example}{例}[section]
+%	\renewcommand{\theexmp}{}
+	\newtheorem{definition}{定義}[section]
+	\newtheorem{q}{問題}[section]
+	\newtheorem{exq}{例題}[section]
+	\newtheorem{keywd}{数学のキーワード}
+
+\theoremstyle{remark}
+\newtheorem{rem}{注意}[section]
+%\newtheorem{example}{例}
+%\renewcommand{\theexample}{}  % to make the notation environment unnumbered
+\newtheorem{claim}{}[]
+\renewcommand{\theclaim}{}  % to make the notation environment unnumbered
+
+\numberwithin{equation}{section}
+
+\newcommand{\theoremref}[1]{Theorem~\ref{#1}}
+\newcommand{\secref}[1]{\S\ref{#1}}
+\newcommand{\lemref}[1]{Lemma~\ref{#1}}
+
+\renewcommand{\proofname}{\textbf{証明}}
+
+% definitions  
+  
+\def\cir{\overset \circ \to} 
+\def\roof{\widehat}
+% Operator names
+\def\Char{\operatorname{char}}
+\def\Res{\operatorname{Res}}
+\def\res{\operatorname{Res}}
+\def\Ad{\operatorname{Ad}}
+\def\ad{\operatorname{ad}}
+\def\pr{\operatorname{Pr}}
+\def\spn{\operatornamewithlimits{span}}
+\def\Spec{\operatorname{Spec}}
+\def\Spf{\operatorname{Spf}}
+\def\image{\operatorname{Image}}
+\def\Image{\operatorname{Image}}
+\def\Ker{\operatorname{Ker}}
+\def\symb{\operatorname{Symb}}
+\def\trace{\operatorname{Trace}}
+\def\exteriord{\operatorname{d}}
+\def\rd{{\operatorname{rd}}}
+\def\rdrels{{\operatorname{rd}/S}}
+\def\Ber{\operatorname{Ber}}
+\def\preBer{\operatorname{preBer}}
+\def\pretau{\operatorname{pre}\tau}
+\def\Hom{\operatorname{Hom}}
+\def\Ext{\operatorname{Ext}}
+\def\LU{\operatorname{LU}}
+\def\UL{\operatorname{UL}}
+\def\Maya{(\operatorname{Maya})}
+\def\Sq{\operatorname{Sq}}
+\def\Jac{\operatorname{Jac}}
+\def\even{\operatorname{even}}
+\def\odd{\operatorname{odd}}
+\def\ddet{{\det}}
+\def\Det{\operatorname{Det}}
+\def\detf{{\det_{\operatorname{f}}}}
+%\def\ddet{{\overset{\operatorname{top}}\to{\wedge}}}
+\def\Gr{\operatorname{Gr}}
+\def\Func{\operatorname{Func.}}
+\def\even{\operatorname{even}}
+\def\odd{\operatorname{odd}}
+\def\cpt{{\operatorname{cpt}}}
+\def\diagonal{{\operatorname{diagonal}}}
+\def\Span{{\operatorname{span}}}
+\def\det{\operatorname{det}}
+\def\an{{\operatorname{an}}}
+\def\Ht{{\operatorname{ht}}}
+\def\ress{{\operatorname{ress}}}
+\def\super{{\operatorname{super}}}
+\def\nct{{\operatorname{nct}}}
+\def\ord{{\operatorname{ord}}}
+\def\ab{{\operatorname{ab}}}
+\def\ur{{\operatorname{ur}}}
+\def\vol{{\operatorname{vol}}}
+\def\GL{{\operatorname{GL}}}
+\def\Def{{\operatorname{Def}}}
+\def\Mod{{\operatorname{mod}}}
+\def\id{{\operatorname{id}}}
+\def\×{\times}
+\def\nearlyeq{\fallingdotseq}
+\def\restprod{\sideset{}{'}\prod}
+
+
+\def\bra#1{\langle#1|}
+\def\ket#1{|#1\rangle}
+\def\bracket#1{{\langle #1 \rangle}}
+\def\indices{{\frak I}}
+\def\iff{{\Leftrightarrow}}
+\def\parity{{\boldsymbol\Pi}}
+\def\parityof{{\operatorname{parity}}}
+%\def\zahl#1#2{\{#1,\dots,#2\}}
+\def\zahl#1#2{{\pmb [}#1,#2{\pmb ]}}
+\def\one{{\langle1\rangle}}
+\def\zero{{\langle0\rangle}}
+\def\adele{\Q_A}
+\def\idele{\Q_A^\times}
+\def\twopii{2\pi\sqrt{-1}}
+\newcommand{\Z}{{\mbox{${\mathbb {Z}}$}}}
+\newcommand{\Q}{\mbox{${\mathbb {Q}}$}}
+\newcommand{\R}{\mbox{${\mathbb {R}}$}}
+\newcommand{\N}{\mbox{${\mathbb {N}}$}}
+\newcommand{\I}{\mbox{${\sqrt {-1}}$}}
+\def\A{{\mathbb {A}}}
+\def\C{{\mathbb {C}}}
+\def\F{{\mathbb {F}}}
+\def\T{{\cal T}}
+\def\ep{\epsilon}
+\def\D{\cal D}
+\def\wz{\frak z}
+\def\ef{\frak f}
+\def\Nor{\frak {N}}
+\def\Ll{\cal L}
+\def\H{{\cal H}}
+\def\ind{\operatorname{ind}}
+\def\Gal{\operatorname{Gal}}
+\def\sn{\operatorname{sn}}
+\def\SL{\operatorname{SL}}
+\def\SL{\operatorname{SL}}
+\def\PSL{\operatorname{PSL}}
+\def\Spl{\operatorname{Spl}}
+\def\Spr{\operatorname{Spr}}
+\def\RR{\cal R}
+\def\Haa{\frak H}
+\def\M{\frak M}
+\def\O{\frak O}
+\def\Ef{\mathbb F}
+\def\oo{\cal O}
+\def\Div{\operatorname{Div}}
+\def\Pic{\operatorname{Pic}}
+\def\Aut{\operatorname{Aut}}
+\def\Geo{\operatorname{Geo}}
+\def\bimod{\operatorname{bimod}}
+
+% others
+\def\Aaa{{\cal A}}
+\def\Bee{{\cal{B} }} 
+\def\G{{\mathbb{G} }} 
+\def\Kee{{\cal{K} }} 
+\def\Uuu{{\cal{U} }} 
+\def\V{{\cal{V} }} 
+\def\X{{\mathbb{X} }} 
+\def\Cee{{\mathcal{C}}}
+\def\N{\mathbb N}
+\def\Aa{\frak A}
+\def\P{\mathbb P}
+\def\ef{\cal {F}}
+
+\def\bydef{{\overset{\operatorname{def}}{=}}}
+\def\Kappa{K} 
+\def\Eta{H}
+\def\al{{\alpha}}
+\def\der#1#2{\frac{d#1}{d#2}}
+\def\partder#1{\frac{\partial}{\partial #1}}
+\def\partderiv#1#2{\frac{\partial#1}{\partial #2}}
+\def\smooth{{C^\infty}}
+\def\puiseux{\varinjlim_N \C((t^{1/N}))}
+\def\tensor{\otimes}
+\def\Directsum{\bigoplus}
+\def\directsum{\oplus}
+\def\isoto{\cong}
+\def\compose{\circ}
+\def\fprod{*}
+\def\tr{\operatorname{tr}}
+\def\moebius{\operatorname{\text{M\"ob}}}
+\newcommand{\Leg}[2]{\mbox{$\left(\dfrac{#1}{#2}\right)$}}
+\newcommand{\Fp}{\mbox{${\mathbb F}_p$}}
+\newcommand{\kpeke}{\mbox{$k^\times$}}
+\def\upin{\cup \!\! \!\! \shortmid}
+\def\U{\operatorname{U}}
+\def\sgn{\operatorname{sgn}}
+\def\Orbit{\operatorname{Orbit}}
+% \newcommand{\bg}{\family{cmr}\size{20}{12pt}\selectfont}
+%\newcommand{\bigzerol}{\smash{\hbox{\bg 0}}}
+\newcommand{\bigzerol}{\smash{\hbox{\huge 0}}}
+%\newcommand{\bigzerou}{\smash{\lower1.7ex\hbox{\bg 0}}}
+\newcommand{\bigzerou}{\smash{\lower1.7ex\hbox{\huge 0}}}
+\def\generated#1{\langle #1 \rangle}
+\def\generatedring#1{\langle #1 \rangle_{\text{ring}}}
+\def\generatedideal#1{\langle #1 \rangle_{\text{ideal}}}
+\def\dummyspace{{\ }}
+\def\gyume{$\langle\!\langle$}
+\def\emuyg{\!$\rangle\!\rangle$}
+\def\kakko{\hskip -0.5pc「\phantom{a}}
+\newcommand{\rank}{\operatorname{rank}}
+% end of \def
+
+\newenvironment{qqa}{\begin{myq}}{
+%\\
+\vskip0.5\baselineskip
+\noindent
+\hfill\ovalbox{
+\begin{minipage}{1pc}
+答: \\
+
+\end{minipage}\qquad
+\begin{minipage}{15cm}
+{\phantom{\Large AAAAAAAAAAAAAAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa }}
+\end{minipage}
+}
+\vskip\baselineskip
+%\\
+\end{myq}
+
+
+
+
+
+}
+
+
+\newcommand{\Lor}{\operatorname{ or }}
+\newcommand{\Small}{\small}
+\newcommand{\SMALL}{\small}
+\date{}
+\newcommand{\algebra}{{\operatorname{alg}}}
+
