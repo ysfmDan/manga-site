@@ -15,13 +15,25 @@ body {
 
 .next-btn {
     display: inline-block;
-    background-color: #333;
-    color: #fff;
+    background-color: #FF5A00;
+    color: #FFFFFF;
     padding: 15px 30px;
     text-decoration: none;
     border-radius: 25px;
     font-weight: bold;
+		border: 2px solid #222222;
 }
+.next-btn2 {
+    display: inline-block;
+    background-color: #5E4AE3;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+		border: 2px solid #222222;
+}
+
 
 /* 縦並び用のコンテナ */
 .manga-container {
@@ -47,6 +59,7 @@ body {
 .manga-panel img {
     width: 100%;
     height: auto;
+    max-width: 500px;
 }
 
 .manga-panel p {
@@ -55,4 +68,7 @@ body {
     margin-top: 15px;
     white-space: pre-wrap; /* これを追加：HTML内の改行が有効になります */
 }
-
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+  }
