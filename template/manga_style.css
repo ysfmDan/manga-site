@@ -33,6 +33,17 @@ body {
     font-weight: bold;
 		border: 2px solid #222222;
 }
+.next-btnO {
+    display: inline-block;
+    background-color: olive;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+		border: 2px solid #222222;
+}
+
 
 
 /* 縦並び用のコンテナ */
