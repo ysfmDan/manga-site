@@ -106,4 +106,14 @@ body {
   margin-left: 1em;
 }
 
+.container {
+  display: flex;           /* 中の要素を横一列に並べる */
+  align-items: center;     /* 縦方向の揃え位置（中央揃え） */
+  gap: 16px;               /* 要素同士の間のすき間 */
+}
+
+.item {
+  border: 1px solid #ccc;  /* 枠線（分かりやすくするための例） */
+  padding: 8px;
+}
 
