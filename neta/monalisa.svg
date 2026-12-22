@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <!-- 背景（暗いトーンのグラデーション） -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1c13"/>
+      <stop offset="70%" stop-color="#2d301d"/>
+      <stop offset="100%" stop-color="#1b1c14"/>
+    </linearGradient>
+    <!-- 肌のシャドウ用グラデーション -->
+    <radialGradient id="skinGrad" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#e8cfa1"/>
+      <stop offset="60%" stop-color="#d0b382"/>
+      <stop offset="100%" stop-color="#967b55"/>
+    </radialGradient>
+  </defs>
+  
+  <rect width="400" height="500" fill="url(#bgGrad)"/>
+
+  <!-- 遠景の謎めいた川/道（最小限の流線） -->
+  <path d="M 0 260 Q 60 250 100 280 T 160 270" fill="none" stroke="#4a533c" stroke-width="8" opacity="0.4"/>
+  <path d="M 400 280 Q 330 290 300 270 T 240 290" fill="none" stroke="#5d5a3a" stroke-width="6" opacity="0.3"/>
+
+  <!-- 髪の毛（後ろ側と全体のボリューム） -->
+  <path d="M 130 180 Q 120 280 110 350 L 290 350 Q 280 280 270 180 Z" fill="#12110f"/>
+
+  <!-- 体のシルエット（衣装のベースカラー） -->
+  <path d="M 100 350 Q 120 310 160 300 Q 200 310 240 300 Q 280 310 300 350 L 340 500 L 60 500 Z" fill="#25281e"/>
+
+  <!-- 顔・首・胸元の肌ベース（一体化して要素削減） -->
+  <path d="M 160 140 Q 140 190 160 230 Q 160 270 170 300 Q 200 320 230 300 Q 240 270 240 230 Q 260 190 240 140 Q 200 120 160 140 Z" fill="url(#skinGrad)"/>
+
+  <!-- ヴェール（頭部を覆う半透明の布） -->
+  <path d="M 155 135 Q 200 120 245 135 Q 265 180 260 250 Q 220 230 140 250 Q 135 180 155 135 Z" fill="#000000" opacity="0.35"/>
+
+  <!-- 服の胸元の開き（スクエアネック） -->
+  <path d="M 165 305 Q 200 320 235 305 L 225 340 Q 200 345 175 340 Z" fill="#1a1b14"/>
+
+  <!-- 顔のパーツ（極限まで抽象化） -->
+  <!-- 象徴的な髪のセンター分けの影 -->
+  <path d="M 195 130 L 205 130 L 200 150 Z" fill="#12110f"/>
+  
+  <!-- 影で表現する微かな微笑み（目元と口元の陰影） -->
+  <ellipse cx="185" cy="185" rx="10" ry="3" fill="#6e5a44" opacity="0.7"/> <!-- 左目影 -->
+  <ellipse cx="215" cy="185" rx="10" ry="3" fill="#6e5a44" opacity="0.7"/> <!-- 右目影 -->
+  <path d="M 193 185 Q 200 215 205 215" fill="none" stroke="#846c4f" stroke-width="3" stroke-linecap="round"/> <!-- 鼻筋の影 -->
+  <path d="M 188 228 Q 200 234 212 228" fill="none" stroke="#5c3a21" stroke-width="2.5" stroke-linecap="round"/> <!-- 微笑む口元 -->
+
+  <!-- 組まれた手（ミニマルな重なり） -->
+  <ellipse cx="200" cy="450" rx="45" ry="25" fill="#cca876" transform="rotate(-10 200 450)"/>
+  <ellipse cx="220" cy="460" rx="40" ry="20" fill="#dfbe8c" transform="rotate(15 220 460)"/>
+</svg>
+
