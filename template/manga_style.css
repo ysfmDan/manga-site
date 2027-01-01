@@ -117,3 +117,7 @@ body {
   padding: 8px;
 }
 
+.big {
+  font-size: 1.5em; /* 親要素の1.5倍（150% や 24px でもOK） */
+}
+
