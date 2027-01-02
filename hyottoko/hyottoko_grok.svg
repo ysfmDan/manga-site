@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="280" height="308">
+  <!-- 顔の輪郭（雑） -->
+  <path d="M40 60 Q20 110 35 170 Q100 210 165 170 Q180 110 160 60 Q100 20 40 60" 
+        fill="#f5d0a9" stroke="#333" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- 左目（でかい・ちょっとつぶれた感じ） -->
+  <ellipse cx="68" cy="95" rx="22" ry="18" fill="white" stroke="#222" stroke-width="2.5"/>
+  <circle cx="72" cy="98" r="8" fill="#222"/>
+
+  <!-- 右目 -->
+  <ellipse cx="132" cy="95" rx="22" ry="18" fill="white" stroke="#222" stroke-width="2.5"/>
+  <circle cx="128" cy="98" r="8" fill="#222"/>
+
+  <!-- 鼻（ちょっと曲がってる） -->
+  <path d="M95 115 Q108 130 92 145" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- ひょっとこ口（尖ってるやつ） -->
+  <path d="M75 155 Q100 195 125 155 Q110 175 90 175 Q80 165 75 155" 
+        fill="#e07a7a" stroke="#333" stroke-width="2.8" stroke-linejoin="round"/>
+
+  <!-- ほっぺの赤み（雑に） -->
+  <ellipse cx="55" cy="135" rx="18" ry="12" fill="#f0a0a0" opacity="0.6"/>
+  <ellipse cx="145" cy="135" rx="18" ry="12" fill="#f0a0a0" opacity="0.6"/>
+</svg>
